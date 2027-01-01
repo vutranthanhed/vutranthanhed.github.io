@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>Dr Tran Thanh Vu</title>
-    <link href="https://vutranthanhed.github.io/feed.xml" rel="self" />
-    <link href="https://vutranthanhed.github.io" />
+    <link href="https://vuttlab.com/feed.xml" rel="self" />
+    <link href="https://vuttlab.com" />
     <updated>2026-10-03T17:57:30+07:00</updated>
     <author>
         <name>Vu Tran-Thanh</name>
     </author>
-    <id>https://vutranthanhed.github.io</id>
+    <id>https://vuttlab.com</id>
 
     <entry>
         <title>The MA Toolkit: Setting Up for Your Thesis</title>
         <author>
             <name>Vu Tran-Thanh</name>
         </author>
-        <link href="https://vutranthanhed.github.io/news/the-ma-toolkit-setting-up-for-your-thesis/"/>
-        <id>https://vutranthanhed.github.io/news/the-ma-toolkit-setting-up-for-your-thesis/</id>
+        <link href="https://vuttlab.com/news/the-ma-toolkit-setting-up-for-your-thesis/"/>
+        <id>https://vuttlab.com/news/the-ma-toolkit-setting-up-for-your-thesis/</id>
 
         <updated>2026-10-03T17:57:23+07:00</updated>
             <summary type="html">
@@ -61,8 +61,8 @@
         <author>
             <name>Vu Tran-Thanh</name>
         </author>
-        <link href="https://vutranthanhed.github.io/news/edures101-sample-experimental-study/"/>
-        <id>https://vutranthanhed.github.io/news/edures101-sample-experimental-study/</id>
+        <link href="https://vuttlab.com/news/edures101-sample-experimental-study/"/>
+        <id>https://vuttlab.com/news/edures101-sample-experimental-study/</id>
 
         <updated>2026-09-23T15:41:04+07:00</updated>
             <summary type="html">
@@ -182,8 +182,8 @@
         <author>
             <name>Vu Tran-Thanh</name>
         </author>
-        <link href="https://vutranthanhed.github.io/news/edures-session-03-web-practice/"/>
-        <id>https://vutranthanhed.github.io/news/edures-session-03-web-practice/</id>
+        <link href="https://vuttlab.com/news/edures-session-03-web-practice/"/>
+        <id>https://vuttlab.com/news/edures-session-03-web-practice/</id>
 
         <updated>2026-09-16T17:57:52+07:00</updated>
             <summary type="html">
@@ -1342,8 +1342,8 @@
         <author>
             <name>Vu Tran-Thanh</name>
         </author>
-        <link href="https://vutranthanhed.github.io/news/criticality-for-writing-at-ma-level/"/>
-        <id>https://vutranthanhed.github.io/news/criticality-for-writing-at-ma-level/</id>
+        <link href="https://vuttlab.com/news/criticality-for-writing-at-ma-level/"/>
+        <id>https://vuttlab.com/news/criticality-for-writing-at-ma-level/</id>
 
         <updated>2026-08-24T08:51:16+07:00</updated>
             <summary type="html">
@@ -1385,8 +1385,8 @@
         <author>
             <name>Vu Tran-Thanh</name>
         </author>
-        <link href="https://vutranthanhed.github.io/news/call-for-participants-reality-shock-as-transformative-learning/"/>
-        <id>https://vutranthanhed.github.io/news/call-for-participants-reality-shock-as-transformative-learning/</id>
+        <link href="https://vuttlab.com/news/call-for-participants-reality-shock-as-transformative-learning/"/>
+        <id>https://vuttlab.com/news/call-for-participants-reality-shock-as-transformative-learning/</id>
 
         <updated>2026-08-17T09:23:24+07:00</updated>
             <summary type="html">
@@ -1420,8 +1420,8 @@
         <author>
             <name>Vu Tran-Thanh</name>
         </author>
-        <link href="https://vutranthanhed.github.io/news/research-workshop-crafting-a-scholarly-argument-for-your-paper/"/>
-        <id>https://vutranthanhed.github.io/news/research-workshop-crafting-a-scholarly-argument-for-your-paper/</id>
+        <link href="https://vuttlab.com/news/research-workshop-crafting-a-scholarly-argument-for-your-paper/"/>
+        <id>https://vuttlab.com/news/research-workshop-crafting-a-scholarly-argument-for-your-paper/</id>
 
         <updated>2026-08-13T20:13:09+07:00</updated>
             <summary type="html">
